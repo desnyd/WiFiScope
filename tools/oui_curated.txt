@@ -1,0 +1,93 @@
+# WiFiScope bundled vendor (OUI) database - curated subset, NOT the full IEEE registry.
+#
+# Format: <prefix><TAB><vendor>   (prefix = 3..6 bytes, with or without separators)
+# Lines starting with '#' and blank lines are ignored.
+#
+# Import the complete IEEE list (or Wireshark's `manuf` / nmap's `nmap-mac-prefixes`) from
+# Settings > Vendor database to cover every manufacturer.
+#
+# --- virtualization ---
+000C29	VMware
+001C14	VMware
+005056	VMware
+00155D	Microsoft (Hyper-V)
+001DD8	Microsoft
+00163E	Xen / Citrix
+# --- mobile & consumer ---
+001A11	Google
+ACBC32	Apple
+A483E7	Apple
+000A27	Apple
+000D93	Apple
+001451	Apple
+0016CB	Apple
+0019E3	Apple
+001B63	Apple
+001D4F	Apple
+001F5B	Apple
+0021E9	Apple
+002332	Apple
+00254B	Apple
+0026BB	Apple
+0012FB	Samsung Electronics
+001599	Samsung Electronics
+001632	Samsung Electronics
+001A80	Samsung Electronics
+001D25	Samsung Electronics
+002119	Samsung Electronics
+002339	Samsung Electronics
+00243C	Samsung Electronics
+002538	Samsung Electronics
+00265F	Samsung Electronics
+64B473	Xiaomi Communications
+FC64BA	Xiaomi Communications
+7811DC	Xiaomi Communications
+286C07	Xiaojia (Xiaomi ecosystem)
+# --- infrastructure ---
+00E0FC	Huawei
+049938	Huawei
+6416F0	Huawei
+C81479	Huawei
+600308	TP-Link
+EC086B	TP-Link
+14CC20	TP-Link
+50C7BF	TP-Link
+A0F3C1	TP-Link
+A85E45	TP-Link
+B0487A	TP-Link
+D80D17	TP-Link
+F483CD	TP-Link
+0418D6	Ubiquiti Networks
+44D9E7	Ubiquiti Networks
+001E4A	NETGEAR
+20E52A	NETGEAR
+C40415	NETGEAR
+0014BF	Linksys / Belkin
+001839	Linksys / Belkin
+000163	Cisco Systems
+000531	Cisco Systems
+00141B	Cisco Systems
+001E13	Cisco Systems
+002155	Cisco Systems
+002304	Cisco Systems
+002545	Cisco Systems
+001185	Hewlett-Packard
+# --- wlan chip vendors (many rebranded routers) ---
+001B77	Intel Corporate
+0024D7	Intel Corporate
+0026C7	Intel Corporate
+001977	Qualcomm (Atheros)
+3CA8ED	Qualcomm
+# --- single board computers & IoT ---
+B827EB	Raspberry Pi Foundation
+DCA632	Raspberry Pi Trading
+246F28	Espressif Inc (ESP32/ESP8266)
+3C6104	Espressif Inc (ESP32/ESP8266)
+5CCF7F	Espressif Inc (ESP32/ESP8266)
+600194	Espressif Inc (ESP32/ESP8266)
+84CCA2	Espressif Inc (ESP32/ESP8266)
+C42619	Espressif Inc (ESP32/ESP8266)
+E8DB84	Espressif Inc (ESP32/ESP8266)
+F412FA	Espressif Inc (ESP32/ESP8266)
+3CBD3E	Amazon Technologies
+40B4CD	Amazon Technologies

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Only user preferences are backed up. Everything else (imported OUI database, cached history,
+  share exports) is either re-downloadable or user-specific output and is deliberately left out:
+  `allowBackup` copies just the domains listed below, so no <exclude> entries are required.
+-->
+<full-backup-content>
+    <include
+        domain="sharedpref"
+        path="." />
+</full-backup-content>
